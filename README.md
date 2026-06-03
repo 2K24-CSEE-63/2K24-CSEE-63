@@ -14,11 +14,11 @@
 
 ### 🚀 About Me
 
-- 🔭 Building **cross-platform mobile apps with Flutter & Firebase**
-- 🌱 Learning **Riverpod & Clean Architecture** 
-- 👯 Open to **Remote roles worldwide**
-- 💬 Ask me about **Flutter, Dart, Firebase, REST APIs**
-- 📫 Reach me: **ilyas.dev001@gmail.com**
+-  Building **cross-platform mobile apps with Flutter & Firebase**
+-  Learning **Riverpod & Clean Architecture** 
+-  Open to **Remote roles worldwide**
+-  Ask me about **Flutter, Dart, Firebase, REST APIs**
+-  Reach me: **ilyas.dev001@gmail.com**
 
 ---
 
