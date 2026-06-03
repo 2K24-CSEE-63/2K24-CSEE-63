@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Muhammad Ilyas</h1>
-<h3 align="center">Flutter & Firebase Developer from Pakistan 🇵🇰</h3>
+<h1 align="center">Hi, I'm Muhammad Ilyas</h1>
+<h3 align="center">Flutter & Firebase Developer</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-ilyas-a37a47237" target="_blank">
@@ -12,7 +12,7 @@
 
 ---
 
-### 🚀 About Me
+###  About Me
 
 -  Building **cross-platform mobile apps with Flutter & Firebase**
 -  Learning **Riverpod & Clean Architecture** 
@@ -22,7 +22,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
