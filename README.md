@@ -18,7 +18,7 @@
 ## 👋 About Me
 
 💻 Mobile Application Developer (Flutter)  
-🎓 Software Engineering Student — MUET Jamshoro  
+🎓 Software Engineering Student — UOS Jamshoro  
 🚀 I build scalable, production-ready mobile applications with clean architecture and modern engineering practices.
 
 I focus on writing **maintainable, testable, and scalable code** with real-world production standards.
